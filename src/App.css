@@ -1,0 +1,126 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f7f7f5;
+  color: #1a1a1a;
+}
+
+.app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+
+.app-header { margin-bottom: 2rem; }
+
+h1 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.6;
+  margin: 0;
+  max-width: 640px;
+}
+
+.search-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 2.5rem;
+}
+
+.ticker-input {
+  font-size: 1.1rem;
+  padding: 0.55rem 0.9rem;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  width: 140px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.ticker-input:focus { border-color: #2a78d6; }
+
+.search-btn {
+  padding: 0.55rem 1.25rem;
+  background: #1a1a1a;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.search-btn:hover { background: #333; }
+
+.chart-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin: 0 0 1rem;
+}
+
+.chart-section { margin-bottom: 2rem; }
+
+.term-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin-top: 1.5rem;
+}
+
+.stat-card {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 10px;
+  padding: 1rem 1.1rem;
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 4px;
+}
+
+.stat-value {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.stat-value.green { color: #1a7f4b; }
+.stat-value.red   { color: #c0392b; }
+
+.stat-sub {
+  font-size: 0.85rem;
+  color: #555;
+  margin-top: 2px;
+}
+
+.error-msg {
+  color: #c0392b;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.empty-state {
+  text-align: center;
+  color: #999;
+  margin-top: 4rem;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 600px) {
+  .app { padding: 1.25rem 1rem 3rem; }
+  h1   { font-size: 1.35rem; }
+  .term-summary { grid-template-columns: 1fr 1fr; }
+}
